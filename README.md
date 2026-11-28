@@ -11,8 +11,8 @@ Soluciones de competencias de [Kaggle](https://www.kaggle.com/carlodavid): machi
 | House Prices | Regresion | LightGBM + Ridge sobre log(precio) | RMSE del log (mas bajo = mejor) | 0.12468 |
 | Titanic | Clasificacion tabular | Titulo, familia, cubierta + LightGBM | Accuracy | 0.76555 |
 | Digit Recognizer (MNIST) | Vision por computadora | Red convolucional (Keras) | Accuracy | 0.98821 |
-| Disaster Tweets | NLP | TF-IDF + Regresion Logistica | F1 | En proceso |
-| Housing Prices (Kaggle Learn) | Regresion | LightGBM + Ridge | MAE en dolares | En proceso |
+| Disaster Tweets | NLP | TF-IDF + Regresion Logistica | F1 | 0.80294 |
+| Housing Prices (Kaggle Learn) | Regresion | LightGBM + Ridge | MAE en dolares (mas bajo = mejor) | 12,707 |
 
 ## Proximo
 
